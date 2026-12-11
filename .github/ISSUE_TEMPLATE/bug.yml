@@ -1,0 +1,21 @@
+name: Bug report
+description: Report something that is not working.
+title: "bug: "
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: Include steps to reproduce if you can.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Version
+      description: Include the version and relevant environment details.
+    validations:
+      required: false

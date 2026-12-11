@@ -1,0 +1,15 @@
+name: Translation
+description: Report a translation issue or suggest a translation.
+title: "l10n: "
+body:
+  - type: input
+    attributes:
+      label: Language
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What needs changing?
+      description: Include the file or text and your suggested translation.
+    validations:
+      required: true
